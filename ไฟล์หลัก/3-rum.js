@@ -65,7 +65,7 @@ function runNextTest() {
                 }).catch((error) => { scheduleNextTest(); });
         }).catch((error) => { scheduleNextTest(); });
 }
-*********/
 shuffle(zoneList);
 runNextTest();
 runMetricsTest();
+****************/
